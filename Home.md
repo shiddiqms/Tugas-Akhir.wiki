@@ -1,0 +1,13 @@
+Welcome to the Tugas-Akhir wiki!
+
+//Indonesian
+
+Ini merupakan project tugas akhir saya
+
+Disini saya menggunakan node-red sebagai tempat utama dalam memprogram project ini
+
+AC yang digunakan ialah AC yang ada di rumah saya
+
+UI kontrol dalam melakukan efisiensi energi AC dengan node-red dashboard UI dan untuk monitoring data digunakan node-red dashboard UI dan Grafana
+
+ 
