@@ -14,4 +14,14 @@ berikut ialah flowchart node-red dan UI node red
 ![](https://github.com/shiddiqms/Tugas-Akhir/blob/main/gambar/Flowchart.png)
 ![](https://github.com/shiddiqms/Tugas-Akhir/blob/main/gambar/UI.png)
 
- 
+UI grafana
+
+![](https://github.com/shiddiqms/Tugas-Akhir/blob/main/gambar/Grafana.PNG)
+
+Data Hasil Kontrol Kontrol AC
+
+![](https://github.com/shiddiqms/Tugas-Akhir/blob/main/gambar/Temperature%26Humidity.png)
+![](https://github.com/shiddiqms/Tugas-Akhir/blob/main/gambar/PMV.png)
+![](https://github.com/shiddiqms/Tugas-Akhir/blob/main/gambar/Power.png)
+
+
