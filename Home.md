@@ -9,5 +9,9 @@ Disini saya menggunakan node-red sebagai tempat utama dalam memprogram project i
 AC yang digunakan ialah AC yang ada di rumah saya
 
 UI kontrol dalam melakukan efisiensi energi AC dengan node-red dashboard UI dan untuk monitoring data digunakan node-red dashboard UI dan Grafana
+berikut ialah flowchart node-red dan UI node red
+
+![](https://github.com/shiddiqms/Tugas-Akhir/blob/main/gambar/Flowchart.png)
+![](https://github.com/shiddiqms/Tugas-Akhir/blob/main/gambar/UI.png)
 
  
